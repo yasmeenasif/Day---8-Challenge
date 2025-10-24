@@ -1,0 +1,70 @@
+body {
+font-family: Arial, sans-serif;
+background: #f0f4ff;
+margin: 0;
+height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+/* Popup form */
+.popup {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+background: white;
+padding: 20px;
+border-radius: 10px;
+width: 350px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.overlay{
+    position:absolute;
+    display: block;
+    width:350px;
+    height:400px;
+    /* border:1px solid black; */
+    justify-content: center;
+    align-items: center;
+}
+.popup label {
+display: block;
+margin-top: 10px;
+font-weight: bold;
+color: #555;
+}
+
+
+.popup input, .popup select {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+border: 1px solid #ccc;
+border-radius: 6px;
+}
+
+
+.popup button {
+/* margin-top: 15px; */
+/* width: 100%; */
+background-color: #4f46e5;
+}
+.submit {
+    display:flex;
+    padding-top:10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.close-btn {
+position: absolute;
+top: 10px;
+right: 10px;
+background: transparent;
+border: none;
+font-size: 20px;
+cursor: pointer;
+}
